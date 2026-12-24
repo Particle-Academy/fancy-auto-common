@@ -15,6 +15,8 @@ upgrading.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-23
+
 ### Changed
 
 - **CI: the lab-certificate gate verifies against the lab's rotated key list.**
